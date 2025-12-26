@@ -1,0 +1,12 @@
+# Node
+node_modules/
+
+# Env
+.env
+
+# Prisma
+backend/prisma/dev.db
+
+# Build
+dist/
+build/
